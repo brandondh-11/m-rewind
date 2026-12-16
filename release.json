@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 99,
-  "versionName": "1.0.98",
-  "notes": "New backstage artist posters and an animated compact title on phones and tablets.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.98.apk",
-  "size": 12855264,
-  "sha256": "8fed07b237863b42c83436683a7b186421cd9c54098b7beaa167f5fc0aa8e954"
+  "versionCode": 100,
+  "versionName": "1.0.99",
+  "notes": "Extend home artwork to both screen edges and restore full display after rotation and unfolding.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.99.apk",
+  "size": 12856653,
+  "sha256": "ac2e3abdd4a695141a93cb96380ae19ad5651868a67e8d8d0077b26745441521"
 }
