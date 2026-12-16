@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 94,
-  "versionName": "1.0.93",
-  "notes": "TV starts with Artist A-Z cards in the guide and focus on the featured Play button.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.93.apk",
-  "size": 12849116,
-  "sha256": "3fcbb6263ebf2245814ffa4710c03f986ff7259bf3c17035b4d89b9883457537"
+  "versionCode": 95,
+  "versionName": "1.0.94",
+  "notes": "Faster TV Back, animated countdown tapes, smarter shuffle, expanded sync, full acoustic shows and video source repairs.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.94.apk",
+  "size": 12852811,
+  "sha256": "95d8f64bfca3a0d803c4a39a1edbcdba918d70fb15c12c9c3fe73da330cb4e68"
 }
