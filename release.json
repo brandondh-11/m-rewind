@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 88,
-  "versionName": "1.0.87",
-  "notes": "Faster TV menus, more accurate remote navigation, larger channel names and compact festival cards.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.87.apk",
-  "size": 11740100,
-  "sha256": "f2fb447518c09b44dbda9d12c025948b321937f02b49319e201422f769989dc7"
+  "versionCode": 89,
+  "versionName": "1.0.88",
+  "notes": "Backstage artist posters on TV, five cards across the guide and one-press access to Settings.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.88.apk",
+  "size": 12341413,
+  "sha256": "e1c5f5cef04a2c03f1373201abfe156ff30b533120e30afb83af5e303f74e217"
 }
