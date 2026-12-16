@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 78,
-  "versionName": "1.0.77",
-  "notes": "TV starts on Play. Up and Down stay in the current guide column, and the right panel follows the highlighted channel. Improved phone artwork, tablet text and list spacing. Reduced Android startup page size.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.77.apk",
-  "size": 11136089,
-  "sha256": "5738eb923fc960a5c544d7232299da6c38a99b9b11be9a52d9fb5e1b9e826f0d"
+  "versionCode": 79,
+  "versionName": "1.0.78",
+  "notes": "Four guide entries with a dedicated channel list for shows, festivals, decades, genres and both awards archives. Simplified remote and touch navigation.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.78.apk",
+  "size": 11135232,
+  "sha256": "26c673961faca9950b9c331c53073d1693dfa79af2b942c6d3633aac761f94d8"
 }
