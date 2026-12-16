@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 114,
-  "versionName": "1.0.113",
-  "notes": "Enable the Android player framing on the web by default and add a picture setting to switch it off.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.113.apk",
-  "size": 12850498,
-  "sha256": "69934cac509a5a6e679e6cb9abbd8e04cd3f695db46f94b2da48226b515e10c6"
+  "versionCode": 115,
+  "versionName": "1.0.114",
+  "notes": "Align the Android phone home screen, guide, video source preferences and player settings with the web version.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.114.apk",
+  "size": 12851381,
+  "sha256": "2fd5e9168ad5ea1d837e04cf16cf28181c246410d78302020a5d2188b81eeb4f"
 }
