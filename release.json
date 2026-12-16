@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 79,
-  "versionName": "1.0.78",
-  "notes": "Four guide entries with a dedicated channel list for shows, festivals, decades, genres and both awards archives. Simplified remote and touch navigation.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.78.apk",
-  "size": 11135232,
-  "sha256": "26c673961faca9950b9c331c53073d1693dfa79af2b942c6d3633aac761f94d8"
+  "versionCode": 80,
+  "versionName": "1.0.79",
+  "notes": "New guide layout and channel art, full-height countdown poster, personalized Favorites and faster yellow A\u2013Z navigation on TV.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.79.apk",
+  "size": 10943547,
+  "sha256": "183658a19169b5dde5e6a9f6b53f0145fb4de7f61113ba9c3fe85723950223c4"
 }
