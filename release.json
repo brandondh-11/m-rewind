@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 107,
-  "versionName": "1.0.106",
-  "notes": "Fit Home to the current phone window after rotation or folding. Include Home edge measurements in the local problem report.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.106.apk",
-  "size": 12856825,
-  "sha256": "9414d541ca575bda1ebff4ce3c9dc745fbb8899bdcab5de347ae0fc8094be165"
+  "versionCode": 108,
+  "versionName": "1.0.107",
+  "notes": "Refresh fullscreen launch settings from the network, keep offline startup and allow rotation.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.107.apk",
+  "size": 12856838,
+  "sha256": "3b064d9e395e3fefffc372f58705cd3fdae2369846c2dd61e731c34d1026ad6d"
 }
