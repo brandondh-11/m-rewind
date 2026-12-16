@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 105,
-  "versionName": "1.0.104",
-  "notes": "Refresh the installed app window at launch and resume without triggering browser fullscreen prompts.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.104.apk",
-  "size": 12856819,
-  "sha256": "930c550b92708053cc66b9ddbfbafdb9b35a6413fdaa0ca0776a7e6805b0dc23"
+  "versionCode": 106,
+  "versionName": "1.0.105",
+  "notes": "Keep the installed fullscreen launch URL, fit the guide to the window and keep mobile player controls inline.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.105.apk",
+  "size": 12856806,
+  "sha256": "b189e4e4c5be07a5cbad1063d249113e07e66aef0a9b6569ee64e183d1b37e7c"
 }
