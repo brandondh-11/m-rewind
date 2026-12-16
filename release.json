@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 116,
-  "versionName": "1.0.115",
-  "notes": "Expanded artist, genre and decade coverage, restored countdown links and added chapter playback.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.115.apk",
-  "size": 12844370,
-  "sha256": "7f0841313e6eb17831bb744ee971f113f76d700e645f28da8748110f1145d415"
+  "versionCode": 117,
+  "versionName": "1.0.116",
+  "notes": "Added 19 artist channels and expanded 184 more with music videos, live performances and shared credits.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.116.apk",
+  "size": 12850563,
+  "sha256": "4b88e28de78f575f69fa34849cb4873db5d10c73908f8567588ca7bfefc34292"
 }
