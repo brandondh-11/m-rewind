@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 106,
-  "versionName": "1.0.105",
-  "notes": "Keep the installed fullscreen launch URL, fit the guide to the window and keep mobile player controls inline.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.105.apk",
-  "size": 12856806,
-  "sha256": "b189e4e4c5be07a5cbad1063d249113e07e66aef0a9b6569ee64e183d1b37e7c"
+  "versionCode": 107,
+  "versionName": "1.0.106",
+  "notes": "Fit Home to the current phone window after rotation or folding. Include Home edge measurements in the local problem report.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.106.apk",
+  "size": 12856825,
+  "sha256": "9414d541ca575bda1ebff4ce3c9dc745fbb8899bdcab5de347ae0fc8094be165"
 }
