@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 96,
-  "versionName": "1.0.95",
-  "notes": "Repaired five video sources, added two acoustic performances and excluded private uploads from playback.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.95.apk",
-  "size": 12853159,
-  "sha256": "39b674b9304d72cb9be1070486ab5f4012f320c16ee349ef183b188ee47f9baf"
+  "versionCode": 97,
+  "versionName": "1.0.96",
+  "notes": "Edge-to-edge phone and tablet layout with a TV-style animated channel guide heading.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.96.apk",
+  "size": 12854054,
+  "sha256": "7e2a6017ac439a3b1359298bf634509c37f47cce861a18e1076d08644de067df"
 }
