@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 83,
-  "versionName": "1.0.82",
-  "notes": "Improved artist navigation on TV and tablet, decade artwork, new countdown titles and a focused channel rotation.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.82.apk",
-  "size": 11506167,
-  "sha256": "52c5067db2813f69f65c070e8c83a0dd51518bcb7fedfaa2f3bcb4fc022a7de5"
+  "versionCode": 84,
+  "versionName": "1.0.83",
+  "notes": "New Time Machine covers, three artist cards per tablet row and a right-edge swipe for the artist index.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.83.apk",
+  "size": 11304029,
+  "sha256": "6acaf4d839dd24e613e31fd5a0e0c24e42334d49f5ab1acb928038a3f8384598"
 }
