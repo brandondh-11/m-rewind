@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 112,
-  "versionName": "1.0.111",
-  "notes": "Remove the Back button and shortcut row at the top of phone settings.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.111.apk",
-  "size": 12850444,
-  "sha256": "cdb1b42d778c223d05e533d0a133708185e05b6eb9da406470a6efc7f714b7ab"
+  "versionCode": 113,
+  "versionName": "1.0.112",
+  "notes": "Honor direct video links and matched recordings for artist channels on the web.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.112.apk",
+  "size": 12850477,
+  "sha256": "84e3169103640396276000971b1557bf28903c0782b6e6d63a299df1a2a91272"
 }
