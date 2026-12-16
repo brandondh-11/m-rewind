@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 87,
-  "versionName": "1.0.86",
-  "notes": "New TV channel guide, artist directory and year-end countdown with animated highlights and remote navigation.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.86.apk",
-  "size": 11738626,
-  "sha256": "7fe5f74dfddc57435e8e2129ad2c88f46ea93da7999f712ed86a99890b24f601"
+  "versionCode": 88,
+  "versionName": "1.0.87",
+  "notes": "Faster TV menus, more accurate remote navigation, larger channel names and compact festival cards.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.87.apk",
+  "size": 11740100,
+  "sha256": "f2fb447518c09b44dbda9d12c025948b321937f02b49319e201422f769989dc7"
 }
