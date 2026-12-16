@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 101,
-  "versionName": "1.0.100",
-  "notes": "Expand the installed Android web app on first tap when Chrome reserves screen space.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.100.apk",
-  "size": 12856762,
-  "sha256": "faa4b853d8456bc2718d3ca9a58255ebd85b3c0c50fd7d039874d92989e9a440"
+  "versionCode": 102,
+  "versionName": "1.0.101",
+  "notes": "Fit Home to the installed app window at launch without automatically requesting browser fullscreen.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.101.apk",
+  "size": 12856814,
+  "sha256": "ebf25362b7e1ba919095a674168c2c6501f6819f6fd5b1e7e53959e6611f5cbb"
 }
