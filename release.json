@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 117,
-  "versionName": "1.0.116",
-  "notes": "Added 19 artist channels and expanded 184 more with music videos, live performances and shared credits.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.116.apk",
-  "size": 12850563,
-  "sha256": "4b88e28de78f575f69fa34849cb4873db5d10c73908f8567588ca7bfefc34292"
+  "versionCode": 118,
+  "versionName": "1.0.117",
+  "notes": "Added artist cover images, faster directory browsing, smoother remote navigation and background scan fixes.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.117.apk",
+  "size": 12880985,
+  "sha256": "e312ec6709d90854123bf8f269826484138c6b800c511a8ed7fdecdb9d47dc7a"
 }
