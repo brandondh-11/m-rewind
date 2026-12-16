@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 81,
-  "versionName": "1.0.80",
-  "notes": "Classic broadcast-style artwork for Time Machine, Genres and Top of the Charts, with dedicated layouts for each screen.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.80.apk",
-  "size": 11151403,
-  "sha256": "6c4de869fe9d3e70356acebd2b7211d2b8c2196df3bf266d651e0247af997261"
+  "versionCode": 82,
+  "versionName": "1.0.81",
+  "notes": "Larger featured artwork, a swipe-out artist index on touch screens, clearer chart years and home-only Settings.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.81.apk",
+  "size": 11151635,
+  "sha256": "f3d62d22235bb628cbfec48d83d3d30fbcadbf2eb0d3f2269ce73faf0b3a62ac"
 }
