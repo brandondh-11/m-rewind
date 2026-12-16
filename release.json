@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 76,
-  "versionName": "1.0.75",
-  "notes": "Install the web app from Settings on phones and tablets. Android updates now use the new release channel.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.75.apk",
-  "size": 11136750,
-  "sha256": "b8fba24e4922c057bffd7868643d3073dc83ac2ce8e62eaca315bec4c5ca7769"
+  "versionCode": 77,
+  "versionName": "1.0.76",
+  "notes": "Artists A-Z opens on 2 on TV. Enjoy larger artwork, a simpler alphabetical guide, seven visible Spotlight videos on phones, OLED black backgrounds and episode lists with guest credits.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.76.apk",
+  "size": 11139681,
+  "sha256": "1f9263360bd7c374dcb439e9a2ba5f7bdc593b9eb756ad964f6abae64d829884"
 }
