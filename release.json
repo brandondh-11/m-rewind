@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 98,
-  "versionName": "1.0.97",
-  "notes": "Use the full screen around camera cutouts and extend the guide to the bottom.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.97.apk",
-  "size": 12854689,
-  "sha256": "d45313553b9bb4e8d17cfdeb77a5eeadcc87e456ecd47e3e0ab908f8558a1835"
+  "versionCode": 99,
+  "versionName": "1.0.98",
+  "notes": "New backstage artist posters and an animated compact title on phones and tablets.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.98.apk",
+  "size": 12855264,
+  "sha256": "8fed07b237863b42c83436683a7b186421cd9c54098b7beaa167f5fc0aa8e954"
 }
