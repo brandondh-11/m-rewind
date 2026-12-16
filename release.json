@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 97,
-  "versionName": "1.0.96",
-  "notes": "Edge-to-edge phone and tablet layout with a TV-style animated channel guide heading.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.96.apk",
-  "size": 12854054,
-  "sha256": "7e2a6017ac439a3b1359298bf634509c37f47cce861a18e1076d08644de067df"
+  "versionCode": 98,
+  "versionName": "1.0.97",
+  "notes": "Use the full screen around camera cutouts and extend the guide to the bottom.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.97.apk",
+  "size": 12854689,
+  "sha256": "d45313553b9bb4e8d17cfdeb77a5eeadcc87e456ecd47e3e0ab908f8558a1835"
 }
