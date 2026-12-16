@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 93,
-  "versionName": "1.0.92",
-  "notes": "Matching icon-only Favorites and Full Screen buttons in the video player.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.92.apk",
-  "size": 12849154,
-  "sha256": "bceae27ea5139b588683a0eb1c0d744cdef30a8234836bbcf4537b7306736f19"
+  "versionCode": 94,
+  "versionName": "1.0.93",
+  "notes": "TV starts with Artist A-Z cards in the guide and focus on the featured Play button.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.93.apk",
+  "size": 12849116,
+  "sha256": "3fcbb6263ebf2245814ffa4710c03f986ff7259bf3c17035b4d89b9883457537"
 }
