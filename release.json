@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 102,
-  "versionName": "1.0.101",
-  "notes": "Fit Home to the installed app window at launch without automatically requesting browser fullscreen.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.101.apk",
-  "size": 12856814,
-  "sha256": "ebf25362b7e1ba919095a674168c2c6501f6819f6fd5b1e7e53959e6611f5cbb"
+  "versionCode": 103,
+  "versionName": "1.0.102",
+  "notes": "Keep the installed web app in its launch display mode across menus and playback without extra fullscreen prompts.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.102.apk",
+  "size": 12856818,
+  "sha256": "528777d344673db900b83696962a69cb29bd8c37c6a0918d1da8ecd33ad8b048"
 }
