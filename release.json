@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 86,
-  "versionName": "1.0.85",
-  "notes": "All ten channel guide thumbnails now fill the same frame on phones, tablets and TV.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.85.apk",
-  "size": 11778438,
-  "sha256": "cb6e0080256af4e2a6f3ec736bad05f088413ebb5a4690b01dc8798131ff2057"
+  "versionCode": 87,
+  "versionName": "1.0.86",
+  "notes": "New TV channel guide, artist directory and year-end countdown with animated highlights and remote navigation.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.86.apk",
+  "size": 11738626,
+  "sha256": "7fe5f74dfddc57435e8e2129ad2c88f46ea93da7999f712ed86a99890b24f601"
 }
