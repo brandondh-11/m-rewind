@@ -1,0 +1,41 @@
+name: Publish M Rewind
+on:
+  push:
+    branches: [main]
+    paths: ['web.zip*']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          sparse-checkout: |
+            web.zip*
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Extract web app
+        run: |
+          set -euo pipefail
+          if [ ! -f web.zip ]; then
+            cat web.zip.001 web.zip.002 > web.zip
+            echo '9b8169f2b3f84309516cc092a0efc27b63d1d3422d6a9dd35cec3db20a59143f  web.zip' | sha256sum -c -
+          fi
+          python -m zipfile -e web.zip site
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
