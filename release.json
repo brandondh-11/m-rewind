@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 108,
-  "versionName": "1.0.107",
-  "notes": "Refresh fullscreen launch settings from the network, keep offline startup and allow rotation.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.107.apk",
-  "size": 12856838,
-  "sha256": "3b064d9e395e3fefffc372f58705cd3fdae2369846c2dd61e731c34d1026ad6d"
+  "versionCode": 109,
+  "versionName": "1.0.108",
+  "notes": "Group phone settings by topic, raise the featured label and settings icon, and update the installed app name.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.108.apk",
+  "size": 12850274,
+  "sha256": "124a47f9e730a95709e6816ee233acc011ac32bb1de99bded1a9be2a320b2320"
 }
