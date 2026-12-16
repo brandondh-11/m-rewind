@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 90,
-  "versionName": "1.0.89",
-  "notes": "Closer animated waveforms, clearer TV startup focus and corrected Artist C artwork.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.89.apk",
-  "size": 12341360,
-  "sha256": "c41c31347ea715a5b4dd10338657e2251d4e9be106cb30bd64c8792c33606ed4"
+  "versionCode": 91,
+  "versionName": "1.0.90",
+  "notes": "Retro cassette covers for every Top of the Charts year in the TV guide.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.90.apk",
+  "size": 12849061,
+  "sha256": "8438fe1e5d7c01a489af26eee61e3fbdb969847b9047da31dab677134a74917e"
 }
