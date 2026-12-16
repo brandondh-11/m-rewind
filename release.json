@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 109,
-  "versionName": "1.0.108",
-  "notes": "Group phone settings by topic, raise the featured label and settings icon, and update the installed app name.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.108.apk",
-  "size": 12850274,
-  "sha256": "124a47f9e730a95709e6816ee233acc011ac32bb1de99bded1a9be2a320b2320"
+  "versionCode": 110,
+  "versionName": "1.0.109",
+  "notes": "Enlarge the Featured Artist title and animated bars on the phone home screen.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.109.apk",
+  "size": 12850384,
+  "sha256": "2be96b3bc42cd97e6f7631158422bbdb9b0f12e23ec573674fa629fdc4272f63"
 }
