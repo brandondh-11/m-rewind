@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 110,
-  "versionName": "1.0.109",
-  "notes": "Enlarge the Featured Artist title and animated bars on the phone home screen.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.109.apk",
-  "size": 12850384,
-  "sha256": "2be96b3bc42cd97e6f7631158422bbdb9b0f12e23ec573674fa629fdc4272f63"
+  "versionCode": 111,
+  "versionName": "1.0.110",
+  "notes": "Honor direct video preferences on the web, handle late outro markers and transition away from finished embeds.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.110.apk",
+  "size": 12850543,
+  "sha256": "13272c0c41871b9d6b1fcc92383218bb4c22362c312637afffb23f422cbb33b3"
 }
