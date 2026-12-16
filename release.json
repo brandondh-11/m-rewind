@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 91,
-  "versionName": "1.0.90",
-  "notes": "Retro cassette covers for every Top of the Charts year in the TV guide.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.90.apk",
-  "size": 12849061,
-  "sha256": "8438fe1e5d7c01a489af26eee61e3fbdb969847b9047da31dab677134a74917e"
+  "versionCode": 92,
+  "versionName": "1.0.91",
+  "notes": "Four visible seconds for Up next between songs, plus retro cassette covers for TV countdowns.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.91.apk",
+  "size": 12849125,
+  "sha256": "157decb6060afb94f55848d66b864d597d3608b34ae700a5da0f81a6c123148e"
 }
