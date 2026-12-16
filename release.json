@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 82,
-  "versionName": "1.0.81",
-  "notes": "Larger featured artwork, a swipe-out artist index on touch screens, clearer chart years and home-only Settings.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.81.apk",
-  "size": 11151635,
-  "sha256": "f3d62d22235bb628cbfec48d83d3d30fbcadbf2eb0d3f2269ce73faf0b3a62ac"
+  "versionCode": 83,
+  "versionName": "1.0.82",
+  "notes": "Improved artist navigation on TV and tablet, decade artwork, new countdown titles and a focused channel rotation.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.82.apk",
+  "size": 11506167,
+  "sha256": "52c5067db2813f69f65c070e8c83a0dd51518bcb7fedfaa2f3bcb4fc022a7de5"
 }
