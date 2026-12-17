@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 123,
-  "versionName": "1.0.122",
-  "notes": "Full-width animated Music Festivals TV header. The guide now opens on the first festival, with all 21 cards visible.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.122.apk",
-  "size": 16644717,
-  "sha256": "0c5cbc1e0aa3bb016dc7c6fa633362346a29fc1e944cc49c284f0159008d36a7"
+  "versionCode": 124,
+  "versionName": "1.0.123",
+  "notes": "TV Auto framing checks side bars and estimates older formats when previews are unclear. Fixed Radiohead\u2019s Creep. Expanded Catalog stats with format, decade and playback counts.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.123.apk",
+  "size": 16646121,
+  "sha256": "4b4d1fdd1d58755b672dc554309dbeadfd4ff9c7bb6ca8e36d4e15c759556e96"
 }
