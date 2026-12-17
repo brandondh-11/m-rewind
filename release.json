@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 128,
-  "versionName": "1.0.127",
-  "notes": "Search follows Favorites in the Channel Guide. Six more Crash Test Dummies videos.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.127.apk",
-  "size": 16672466,
-  "sha256": "d0f525a321517f3471646af58902cc6e0155406140c61e77fb8750c865af3df5"
+  "versionCode": 129,
+  "versionName": "1.0.128",
+  "notes": "Artist A-Z leads the channel list on every screen. Larger tablet guide labels, full-width artwork and faster artist navigation.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.128.apk",
+  "size": 16672918,
+  "sha256": "f63afe580b12fd571d82059b2d37626c72a9dfae554b0f62c90102e0f995bf8f"
 }
