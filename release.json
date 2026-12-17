@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 124,
-  "versionName": "1.0.123",
-  "notes": "TV Auto framing checks side bars and estimates older formats when previews are unclear. Fixed Radiohead\u2019s Creep. Expanded Catalog stats with format, decade and playback counts.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.123.apk",
-  "size": 16646121,
-  "sha256": "4b4d1fdd1d58755b672dc554309dbeadfd4ff9c7bb6ca8e36d4e15c759556e96"
+  "versionCode": 125,
+  "versionName": "1.0.124",
+  "notes": "Uniform animated Genres, Festivals and Time Machine headers, steady channel focus without corner arrows, larger phone artwork, artist image recovery and OLED black backgrounds. Song titles return in the final 15 seconds.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.124.apk",
+  "size": 16648094,
+  "sha256": "020718aec15fed38de85aa7eb37b9bed0f45e69740532f69b9c1e516199af8e6"
 }
