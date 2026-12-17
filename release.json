@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 129,
-  "versionName": "1.0.128",
-  "notes": "Artist A-Z leads the channel list on every screen. Larger tablet guide labels, full-width artwork and faster artist navigation.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.128.apk",
-  "size": 16672918,
-  "sha256": "f63afe580b12fd571d82059b2d37626c72a9dfae554b0f62c90102e0f995bf8f"
+  "versionCode": 130,
+  "versionName": "1.0.129",
+  "notes": "Offline artist artwork, a TV frame picker during playback and animated neon meters.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.129.apk",
+  "size": 18878467,
+  "sha256": "2dd52f631d4b65727c54b2e90cef5f102b63a0f4baeade5ce7b4191e1121a45f"
 }
