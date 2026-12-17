@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 119,
-  "versionName": "1.0.118",
-  "notes": "TV only: choose from four animated 4K frames for classic 4:3 videos in Settings under Playback. Off by default.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.118.apk",
-  "size": 14728428,
-  "sha256": "0bb9824d5e36ca979f93f4a3886a44babd8e770faf012b7169e78c47a819fe4a"
+  "versionCode": 120,
+  "versionName": "1.0.119",
+  "notes": "Matching animated color bars now flank Featured Artist on phone, foldable, tablet and TV.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.119.apk",
+  "size": 14728596,
+  "sha256": "1d16c5aa4e9ee22f641dd08699494a7a3cf8d6165390d01669aeed0e2d536518"
 }
