@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 132,
-  "versionName": "1.0.131",
-  "notes": "Added I'm Not Racist to the Joyner Lucas channel and search.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.131.apk",
-  "size": 18879104,
-  "sha256": "96dbbc69b1d13d32bbb2a816d93dc725f57840a91ee999f5a21ee0fc40448c42"
+  "versionCode": 133,
+  "versionName": "1.0.132",
+  "notes": "Added Smack My Bitch Up to The Prodigy and Search, with a live performance as backup.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.132.apk",
+  "size": 18879120,
+  "sha256": "e8f089c749e9194a0e516ea2c7848df572bad406045df6759f920f1dd4cd9f64"
 }
