@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 133,
-  "versionName": "1.0.132",
-  "notes": "Added Smack My Bitch Up to The Prodigy and Search, with a live performance as backup.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.132.apk",
-  "size": 18879120,
-  "sha256": "e8f089c749e9194a0e516ea2c7848df572bad406045df6759f920f1dd4cd9f64"
+  "versionCode": 134,
+  "versionName": "1.0.133",
+  "notes": "New Suicidal Tendencies artist channel with 11 videos and offline artwork.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.133.apk",
+  "size": 18883105,
+  "sha256": "b5589e228c37bcc3ffe4cfc3a93af28be1a319b947dedb5846b39a6dbec6ae28"
 }
