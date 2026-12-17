@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 135,
-  "versionName": "1.0.134",
-  "notes": "32 new music videos and 18 new artist channels with offline artwork.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.134.apk",
-  "size": 18903611,
-  "sha256": "ac61bf1e23817a5200bca7306ef75b371aa90564c1dcf9cfb7805ad607d71811"
+  "versionCode": 136,
+  "versionName": "1.0.135",
+  "notes": "Animated TV Favorites header, icon-only shuffle and Double Vinyl frame for 4:3 videos.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.135.apk",
+  "size": 18897972,
+  "sha256": "2943b79b42426dd9b1d98f4209c8fca65557b6299e22aad485f3b6268b0f9411"
 }
