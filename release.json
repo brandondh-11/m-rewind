@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 126,
-  "versionName": "1.0.125",
-  "notes": "Updates and Stats at the top of Settings, a simpler Artist A\u2013Z, 30 additional videos and quicker TV navigation.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.125.apk",
-  "size": 16649573,
-  "sha256": "7c3f6260e86ea8787cf7490e024d1886b23608261b2f49ccb8fe9973bc3f9f3d"
+  "versionCode": 127,
+  "versionName": "1.0.126",
+  "notes": "Artist A-Z now leads the TV channel row. Fresh channel shuffles, cleaner player controls and artist cards, 22 more videos.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.126.apk",
+  "size": 16672111,
+  "sha256": "36ae8d9edf769c23cca3001249dd0d314ab18d951ee8a6843ff8c64e9b877c64"
 }
