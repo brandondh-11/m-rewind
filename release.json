@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 134,
-  "versionName": "1.0.133",
-  "notes": "New Suicidal Tendencies artist channel with 11 videos and offline artwork.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.133.apk",
-  "size": 18883105,
-  "sha256": "b5589e228c37bcc3ffe4cfc3a93af28be1a319b947dedb5846b39a6dbec6ae28"
+  "versionCode": 135,
+  "versionName": "1.0.134",
+  "notes": "32 new music videos and 18 new artist channels with offline artwork.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.134.apk",
+  "size": 18903611,
+  "sha256": "ac61bf1e23817a5200bca7306ef75b371aa90564c1dcf9cfb7805ad607d71811"
 }
