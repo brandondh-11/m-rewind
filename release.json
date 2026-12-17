@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 125,
-  "versionName": "1.0.124",
-  "notes": "Uniform animated Genres, Festivals and Time Machine headers, steady channel focus without corner arrows, larger phone artwork, artist image recovery and OLED black backgrounds. Song titles return in the final 15 seconds.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.124.apk",
-  "size": 16648094,
-  "sha256": "020718aec15fed38de85aa7eb37b9bed0f45e69740532f69b9c1e516199af8e6"
+  "versionCode": 126,
+  "versionName": "1.0.125",
+  "notes": "Updates and Stats at the top of Settings, a simpler Artist A\u2013Z, 30 additional videos and quicker TV navigation.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.125.apk",
+  "size": 16649573,
+  "sha256": "7c3f6260e86ea8787cf7490e024d1886b23608261b2f49ccb8fe9973bc3f9f3d"
 }
