@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 131,
-  "versionName": "1.0.130",
-  "notes": "New Joyner Lucas artist channel with 12 videos and offline artwork.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.130.apk",
-  "size": 18879083,
-  "sha256": "4b55c4c7d72055839920c46c10e69f50380b8004564eafb78360425e083774cc"
+  "versionCode": 132,
+  "versionName": "1.0.131",
+  "notes": "Added I'm Not Racist to the Joyner Lucas channel and search.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.131.apk",
+  "size": 18879104,
+  "sha256": "96dbbc69b1d13d32bbb2a816d93dc725f57840a91ee999f5a21ee0fc40448c42"
 }
