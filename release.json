@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 130,
-  "versionName": "1.0.129",
-  "notes": "Offline artist artwork, a TV frame picker during playback and animated neon meters.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.129.apk",
-  "size": 18878467,
-  "sha256": "2dd52f631d4b65727c54b2e90cef5f102b63a0f4baeade5ce7b4191e1121a45f"
+  "versionCode": 131,
+  "versionName": "1.0.130",
+  "notes": "New Joyner Lucas artist channel with 12 videos and offline artwork.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.130.apk",
+  "size": 18879083,
+  "sha256": "4b55c4c7d72055839920c46c10e69f50380b8004564eafb78360425e083774cc"
 }
