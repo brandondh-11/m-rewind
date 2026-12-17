@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 122,
-  "versionName": "1.0.121",
-  "notes": "Animated TV headers, controls inside classic screens, decade-sorted frames, Artist A-Z on return from Settings and cleaner featured photos.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.121.apk",
-  "size": 16644567,
-  "sha256": "1e4c78d452e1664eb03f49fd48e7f04123cf0edffb4766be0ffc5757431188b9"
+  "versionCode": 123,
+  "versionName": "1.0.122",
+  "notes": "Full-width animated Music Festivals TV header. The guide now opens on the first festival, with all 21 cards visible.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.122.apk",
+  "size": 16644717,
+  "sha256": "0c5cbc1e0aa3bb016dc7c6fa633362346a29fc1e944cc49c284f0159008d36a7"
 }
