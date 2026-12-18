@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 143,
-  "versionName": "1.0.142",
-  "notes": "Confirm before removing favorites. Added Estranged by Guns N' Roses.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.142.apk",
-  "size": 18900826,
-  "sha256": "fa84edbdaedecfce26b1ef2cf6382b4a277a9de7635e64b31dba66f00cf91455"
+  "versionCode": 144,
+  "versionName": "1.0.143",
+  "notes": "Five static illustrated Favorites folder covers on TV, phone and tablet.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.143.apk",
+  "size": 19488191,
+  "sha256": "fda96e652b2ebf41effe001967cad67c249b07051fec1233805aec14bfb23236"
 }
