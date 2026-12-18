@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 142,
-  "versionName": "1.0.141",
-  "notes": "New four-digit pairing keypad. Select Connect to submit, keep digits on errors and prevent accidental remote cancellation. Use a fresh PIN for each device.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.141.apk",
-  "size": 18899808,
-  "sha256": "d03fb5eab106920eed508d4f96bae047f387ec24d2a4861c08ad9a8794207b5a"
+  "versionCode": 143,
+  "versionName": "1.0.142",
+  "notes": "Confirm before removing favorites. Added Estranged by Guns N' Roses.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.142.apk",
+  "size": 18900826,
+  "sha256": "fa84edbdaedecfce26b1ef2cf6382b4a277a9de7635e64b31dba66f00cf91455"
 }
