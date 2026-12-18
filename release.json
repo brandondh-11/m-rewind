@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 141,
-  "versionName": "1.0.140",
-  "notes": "Device sync reconnects after dropped replies. Enter four digits to join automatically. Paired devices can enter a new PIN without clearing favorites.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.140.apk",
-  "size": 18899212,
-  "sha256": "fb0dc2c45c7563e5b400369e1bd785ee4ae9e26e36a871d3f885202851eb7703"
+  "versionCode": 142,
+  "versionName": "1.0.141",
+  "notes": "New four-digit pairing keypad. Select Connect to submit, keep digits on errors and prevent accidental remote cancellation. Use a fresh PIN for each device.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.141.apk",
+  "size": 18899808,
+  "sha256": "d03fb5eab106920eed508d4f96bae047f387ec24d2a4861c08ad9a8794207b5a"
 }
