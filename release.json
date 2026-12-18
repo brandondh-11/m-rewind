@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 138,
-  "versionName": "1.0.137",
-  "notes": "Added the official Jet Fighter video to the Butthole Surfers channel.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.137.apk",
-  "size": 18898024,
-  "sha256": "0a71122675a408b7243675a6af4113359f19134a00ef606c1a0b912c5bfb22b0"
+  "versionCode": 139,
+  "versionName": "1.0.138",
+  "notes": "Animated TV Favorite Videos header and shuffle. Four-digit device pairing, merged favorites and custom channels, and sync status.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.138.apk",
+  "size": 18900037,
+  "sha256": "22c48b0405f67091d23d26c7178bd2591f993dfe025ba13c40a61d7e35c04754"
 }
