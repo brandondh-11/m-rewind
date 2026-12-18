@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 137,
-  "versionName": "1.0.136",
-  "notes": "Restore TV channel cards and fix remote navigation from All Videos.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.136.apk",
-  "size": 18898000,
-  "sha256": "eca20d4c3e85e89c0e41fe2edc5adf030405772feb8451c2e4b4f5c7b3a27cea"
+  "versionCode": 138,
+  "versionName": "1.0.137",
+  "notes": "Added the official Jet Fighter video to the Butthole Surfers channel.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.137.apk",
+  "size": 18898024,
+  "sha256": "0a71122675a408b7243675a6af4113359f19134a00ef606c1a0b912c5bfb22b0"
 }
