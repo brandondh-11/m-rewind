@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 144,
-  "versionName": "1.0.143",
-  "notes": "Five static illustrated Favorites folder covers on TV, phone and tablet.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.143.apk",
-  "size": 19488191,
-  "sha256": "fda96e652b2ebf41effe001967cad67c249b07051fec1233805aec14bfb23236"
+  "versionCode": 145,
+  "versionName": "1.0.144",
+  "notes": "Animated cassette Favorites on phones and tablets with shuffle, five tabs and a dedicated tablet folder screen.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.144.apk",
+  "size": 19610492,
+  "sha256": "1abd9ff8b49cdec1c8818f1bf63a9846b47c0e76808c18a1a64273b5ff9003e5"
 }
