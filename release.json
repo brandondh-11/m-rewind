@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 162,
-  "versionName": "1.0.161",
-  "notes": "Back from Christmas favorites returns to All Videos. Red and green Christmas Rewind bezel lettering and no falling snow on the TV frame.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.161.apk",
-  "size": 20987459,
-  "sha256": "d565c16b3c3ca771f47d2f2a47970811b4397cdcaf6dace31ce4f6d148bf1dfe"
+  "versionCode": 163,
+  "versionName": "1.0.162",
+  "notes": "Matching Play Channel and red All Videos buttons with continuous color inside the Christmas focus ring. Back returns from Christmas favorites to All Videos. Red and green Christmas Rewind bezel without snowfall.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.162.apk",
+  "size": 20987471,
+  "sha256": "f82fc3afeee47edca27722640f2a22aa2f1f67983a5f4f0872aafbf935e3310d"
 }
