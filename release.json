@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 159,
-  "versionName": "1.0.158",
-  "notes": "Restored the original animated Christmas Rewind header with the snowy forest, Santa hat TV and channel buttons.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.158.apk",
-  "size": 21184783,
-  "sha256": "d4ac0cf40bd13b99ed7952afeef23125154ca37e022d7ff005cdfd31bebf89ea"
+  "versionCode": 160,
+  "versionName": "1.0.159",
+  "notes": "Christmas village header, saved Christmas videos, candy cane favorites, animated red and chrome widescreen bezel, and OLED-black splash.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.159.apk",
+  "size": 20987343,
+  "sha256": "f516aab6e74d8c5494ab12ff609728d107f800d046bd1225898d95114bb22090"
 }
