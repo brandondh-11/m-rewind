@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 154,
-  "versionName": "1.0.153",
-  "notes": "Smoother Christmas lights and snowfall, slightly larger channel headers, and restored wide TV channel covers.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.153.apk",
-  "size": 20647522,
-  "sha256": "8d987171e9ae4c1e6fd89e4e70de88ad3719cdd000888d1bf7ae697bf0e12b9b"
+  "versionCode": 155,
+  "versionName": "1.0.154",
+  "notes": "Smoother Christmas frame animation with synchronized snowfall and lights on standard and widescreen videos.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.154.apk",
+  "size": 20647531,
+  "sha256": "6ba529617b62f04ff86a6da4209088388f2fe7db0c2c84c0a8a2bb1ca7a0b343"
 }
