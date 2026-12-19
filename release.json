@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 152,
-  "versionName": "1.0.151",
-  "notes": "Christmas Rewind opens directly to an alphabetical video list with an animated header. Scrolling back to the top restores the banner. Includes the LCD Soundsystem holiday recording.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.151.apk",
-  "size": 20651101,
-  "sha256": "95aab5264bea2f01090a36ea67c5345e2d8ff644e6a73ebc792a543bcda906c0"
+  "versionCode": 153,
+  "versionName": "1.0.152",
+  "notes": "Consistent channel banners, a pinned Christmas header with ornament controls, faster list navigation and search, and a video-only Christmas lineup.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.152.apk",
+  "size": 20647408,
+  "sha256": "44823fbb24cf373711e5f71e09ebc5651cac8cedc53ec1206b27b13836d17900"
 }
