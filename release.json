@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 145,
-  "versionName": "1.0.144",
-  "notes": "Animated cassette Favorites on phones and tablets with shuffle, five tabs and a dedicated tablet folder screen.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.144.apk",
-  "size": 19610492,
-  "sha256": "1abd9ff8b49cdec1c8818f1bf63a9846b47c0e76808c18a1a64273b5ff9003e5"
+  "versionCode": 146,
+  "versionName": "1.0.145",
+  "notes": "Christmas Rewind includes 26 holiday videos, an animated snowy header and an exclusive vintage TV frame on all devices.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.145.apk",
+  "size": 20541159,
+  "sha256": "5c20cfc8886837276253bb08454f1726d7167dcdaccdcb3d959d470051ed7bbf"
 }
