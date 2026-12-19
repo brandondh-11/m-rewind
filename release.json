@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 150,
-  "versionName": "1.0.149",
-  "notes": "Christmas Rewind adds Frosted Pines widescreen borders and 10 more holiday videos, including LCD Soundsystem.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.149.apk",
-  "size": 20952837,
-  "sha256": "8dcc499bc2b943e45ecd669e33f42b00f4dc5aee804a9c8b72f9f5952a956717"
+  "versionCode": 151,
+  "versionName": "1.0.150",
+  "notes": "Christmas Rewind adds a new All Videos guide, channel search, icon-only shuffle and animated star garlands for widescreen videos.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.150.apk",
+  "size": 21188400,
+  "sha256": "180c8397cf893822f8d8a92b4886ef17ae13aaffd36c1dfd03fd9fa209a3bd33"
 }
