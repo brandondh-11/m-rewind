@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 155,
-  "versionName": "1.0.154",
-  "notes": "Smoother Christmas frame animation with synchronized snowfall and lights on standard and widescreen videos.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.154.apk",
-  "size": 20647531,
-  "sha256": "6ba529617b62f04ff86a6da4209088388f2fe7db0c2c84c0a8a2bb1ca7a0b343"
+  "versionCode": 156,
+  "versionName": "1.0.155",
+  "notes": "Six-branched snowflakes drift and turn across the Christmas header, TV frame and widescreen garlands.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.155.apk",
+  "size": 20647980,
+  "sha256": "8abd6bcf76d9bae0abaf4d5953e7169c8390332f6a962b272b40a3cf46ab0a07"
 }
