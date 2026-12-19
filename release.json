@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 147,
-  "versionName": "1.0.146",
-  "notes": "Christmas Rewind now has 30 videos including three songs and an animated holiday special from The Philly Specials.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.146.apk",
-  "size": 20541442,
-  "sha256": "ea0d62fa63495b6d1142dd4ed7d2c3fd1fa181907492a85645afd074c9670787"
+  "versionCode": 148,
+  "versionName": "1.0.147",
+  "notes": "Christmas Rewind has 133 videos, an animated Up Next transition and festive widescreen borders.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.147.apk",
+  "size": 20955726,
+  "sha256": "1cb10899c4108d51c214f3b46d93de51d8dcaab1d064c902ee9595979e570cef"
 }
