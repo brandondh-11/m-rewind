@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 153,
-  "versionName": "1.0.152",
-  "notes": "Consistent channel banners, a pinned Christmas header with ornament controls, faster list navigation and search, and a video-only Christmas lineup.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.152.apk",
-  "size": 20647408,
-  "sha256": "44823fbb24cf373711e5f71e09ebc5651cac8cedc53ec1206b27b13836d17900"
+  "versionCode": 154,
+  "versionName": "1.0.153",
+  "notes": "Smoother Christmas lights and snowfall, slightly larger channel headers, and restored wide TV channel covers.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.153.apk",
+  "size": 20647522,
+  "sha256": "8d987171e9ae4c1e6fd89e4e70de88ad3719cdd000888d1bf7ae697bf0e12b9b"
 }
