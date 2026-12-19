@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 163,
-  "versionName": "1.0.162",
-  "notes": "Matching Play Channel and red All Videos buttons with continuous color inside the Christmas focus ring. Back returns from Christmas favorites to All Videos. Red and green Christmas Rewind bezel without snowfall.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.162.apk",
-  "size": 20987471,
-  "sha256": "f82fc3afeee47edca27722640f2a22aa2f1f67983a5f4f0872aafbf935e3310d"
+  "versionCode": 164,
+  "versionName": "1.0.163",
+  "notes": "Christmas widescreen and HD playback controls now fit inside the TV picture, above the bezel.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.163.apk",
+  "size": 20987764,
+  "sha256": "51b256f78bdfdd7186bafb3b2a2868e9d8e5cfde996ad34880d2bb382a3f6e31"
 }
