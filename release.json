@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 160,
-  "versionName": "1.0.159",
-  "notes": "Christmas village header, saved Christmas videos, candy cane favorites, animated red and chrome widescreen bezel, and OLED-black splash.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.159.apk",
-  "size": 20987343,
-  "sha256": "f516aab6e74d8c5494ab12ff609728d107f800d046bd1225898d95114bb22090"
+  "versionCode": 161,
+  "versionName": "1.0.160",
+  "notes": "Compact Christmas controls, a candy cane favorites ornament beside Search, a stationary chrome bezel and an updated holiday lineup.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.160.apk",
+  "size": 20987461,
+  "sha256": "a86f33243c1126c5c2784a213a642b6f3951b5e3085369ec79880cc8cce20338"
 }
