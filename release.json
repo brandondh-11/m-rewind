@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 158,
-  "versionName": "1.0.157",
-  "notes": "Restored the original TV home screen and matched channel headers to its 524-pixel height. Adjusted TV list navigation.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.157.apk",
-  "size": 20648029,
-  "sha256": "39c35639a0e79b0a8e69551b63ef8cae26ea5c31a62384bc7d7ddaecb7baafac"
+  "versionCode": 159,
+  "versionName": "1.0.158",
+  "notes": "Restored the original animated Christmas Rewind header with the snowy forest, Santa hat TV and channel buttons.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.158.apk",
+  "size": 21184783,
+  "sha256": "d4ac0cf40bd13b99ed7952afeef23125154ca37e022d7ff005cdfd31bebf89ea"
 }
