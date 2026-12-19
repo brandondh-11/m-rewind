@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 157,
-  "versionName": "1.0.156",
-  "notes": "Smaller snowflakes on the Christmas header, TV frame and widescreen garlands.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.156.apk",
-  "size": 20647987,
-  "sha256": "24f9fbc39ff0ba14ae20647276c7dcf0cb42f4066e90d208c7bdcfc7b3e37438"
+  "versionCode": 158,
+  "versionName": "1.0.157",
+  "notes": "Restored the original TV home screen and matched channel headers to its 524-pixel height. Adjusted TV list navigation.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.157.apk",
+  "size": 20648029,
+  "sha256": "39c35639a0e79b0a8e69551b63ef8cae26ea5c31a62384bc7d7ddaecb7baafac"
 }
