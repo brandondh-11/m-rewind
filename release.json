@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 165,
-  "versionName": "1.0.164",
-  "notes": "Christmas opens on Play Channel, remembers shuffled openers across launches, and alternates green and red artist names.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.164.apk",
-  "size": 20987952,
-  "sha256": "81410188b6ac4b7c6f27fdaab15e6fc40f2683cc87935c21268cd86267b72763"
+  "versionCode": 166,
+  "versionName": "1.0.165",
+  "notes": "Smaller Android startup page, safer playlist transitions and recovery, faster remote navigation, more reliable focus after playback and library changes.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.165.apk",
+  "size": 20987493,
+  "sha256": "9104af95c941657d4f6d9090a139b24c4e395e7eb6d549c9f9b749afab1214b4"
 }
