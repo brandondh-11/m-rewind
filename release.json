@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 166,
-  "versionName": "1.0.165",
-  "notes": "Smaller Android startup page, safer playlist transitions and recovery, faster remote navigation, more reliable focus after playback and library changes.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.165.apk",
-  "size": 20987493,
-  "sha256": "9104af95c941657d4f6d9090a139b24c4e395e7eb6d549c9f9b749afab1214b4"
+  "versionCode": 167,
+  "versionName": "1.0.166",
+  "notes": "Tablet channel headers match the main banner in portrait and landscape, including Christmas Rewind, Artist A\u2013Z and Favorites.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.166.apk",
+  "size": 20987885,
+  "sha256": "8f6228e1c464294828cc1b41e2d5c6bef711ddbb188acd16288f2bb23be646c2"
 }
