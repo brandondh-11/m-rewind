@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 168,
-  "versionName": "1.0.167",
-  "notes": "Tablet channel rows on the main screen match Christmas Rewind card sizing.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.167.apk",
-  "size": 20988109,
-  "sha256": "fe0e65abbbfc29b73484ac67684915758ff1f83031b04f8da74d92eb6e99e70a"
+  "versionCode": 169,
+  "versionName": "1.0.168",
+  "notes": "62 more official music videos across country, metal, 80s favorites and other genres.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.168.apk",
+  "size": 20986329,
+  "sha256": "fccb2ddfb40c5c4499c1c1d52b5a7adb9a221c0e9ab5f5bf4cbb2ce5ce85e408"
 }
