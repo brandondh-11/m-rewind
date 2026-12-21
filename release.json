@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 173,
-  "versionName": "1.0.172",
-  "notes": "Matched portrait phone channel headers to Home, including Artist A\u2013Z, Genres and Time Machine.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.172.apk",
-  "size": 23480166,
-  "sha256": "a8a8dc60f56079611562afe31dbbd752b3e809274e1a5586a34099514f82ee37"
+  "versionCode": 174,
+  "versionName": "1.0.173",
+  "notes": "Faster Artist A\u2013Z on phones with rounded cards, larger artist names and color-coded genres.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.173.apk",
+  "size": 23481195,
+  "sha256": "ad5240efea9797a20959fef637971f9fd7d613ab2fde98221ec00a6009021723"
 }
