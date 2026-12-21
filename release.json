@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 177,
-  "versionName": "1.0.176",
-  "notes": "Phone update with clearer awards titles, refreshed decade and genre cards, and visible featured controls.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.176.apk",
-  "size": 23482799,
-  "sha256": "983610211581ee5d73c1ddb681cb982fa5f335c91586599f16feb78def472b9a"
+  "versionCode": 178,
+  "versionName": "1.0.177",
+  "notes": "New edge-to-edge artwork for all eleven genres and five decades on phones.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.177.apk",
+  "size": 23753463,
+  "sha256": "cbc99216ccc8d12752bf92d9e7c4e3df5e58bd31acbc7872cf7386889d05e082"
 }
