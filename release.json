@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 171,
-  "versionName": "1.0.170",
-  "notes": "Redesigned phone channel directory with illustrated covers, a larger featured banner and a dedicated back button.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.170.apk",
-  "size": 21794310,
-  "sha256": "2f74a88f1cb9f07c2d4c67bebc6bd5e616d920601b7475428ddf84e2e6f2e9b4"
+  "versionCode": 172,
+  "versionName": "1.0.171",
+  "notes": "Christmas Rewind and Music Festivals now match the home header height on phones.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.171.apk",
+  "size": 22451700,
+  "sha256": "1eb25c84a314f8e6fef9fc0bfe80faea0ada37d4577c659de60e87bdaef1fe27"
 }
