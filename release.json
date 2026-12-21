@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 174,
-  "versionName": "1.0.173",
-  "notes": "Faster Artist A\u2013Z on phones with rounded cards, larger artist names and color-coded genres.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.173.apk",
-  "size": 23481195,
-  "sha256": "ad5240efea9797a20959fef637971f9fd7d613ab2fde98221ec00a6009021723"
+  "versionCode": 175,
+  "versionName": "1.0.174",
+  "notes": "Faster featured video lists, clearer phone controls and all five Favorites tabs visible together.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.174.apk",
+  "size": 23482428,
+  "sha256": "cae42737b14d9928a8c2d806aa5eaaf523ac06137fc91506b66bdedb073dedbc"
 }
