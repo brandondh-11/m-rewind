@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 169,
-  "versionName": "1.0.168",
-  "notes": "62 more official music videos across country, metal, 80s favorites and other genres.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.168.apk",
-  "size": 20986329,
-  "sha256": "fccb2ddfb40c5c4499c1c1d52b5a7adb9a221c0e9ab5f5bf4cbb2ce5ce85e408"
+  "versionCode": 170,
+  "versionName": "1.0.169",
+  "notes": "New portrait phone home screen with retro cover art, featured artists and four illustrated shortcuts.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.169.apk",
+  "size": 21318638,
+  "sha256": "93b8fdeea1e940800fabd0de5e166a89f15baa3826a642f528b413ee315ce2fb"
 }
