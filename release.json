@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 182,
-  "versionName": "1.0.181",
-  "notes": "Christmas Rewind now has a silver Play ornament beside Search on phone, tablet and TV.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.181.apk",
-  "size": 23955672,
-  "sha256": "9227be088d0cf940e04bc8a4d25502bdac598fd1c28403be702a6e2a8aae0efa"
+  "versionCode": 183,
+  "versionName": "1.0.182",
+  "notes": "Christmas Rewind playback controls stay inside the TV frame for all video shapes on phones, tablets and TV.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.182.apk",
+  "size": 23955935,
+  "sha256": "dab5ae5db438696b1dbd8cf29eab24b2f2a5cd6cc82fbe233c36e36d1260cb12"
 }
