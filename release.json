@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 183,
-  "versionName": "1.0.182",
-  "notes": "Christmas Rewind playback controls stay inside the TV frame for all video shapes on phones, tablets and TV.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.182.apk",
-  "size": 23955935,
-  "sha256": "dab5ae5db438696b1dbd8cf29eab24b2f2a5cd6cc82fbe233c36e36d1260cb12"
+  "versionCode": 185,
+  "versionName": "1.0.184",
+  "notes": "Added 320 videos for 221 artists. The catalog now loads separately from the Android startup page to support larger libraries.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.184.apk",
+  "size": 24070401,
+  "sha256": "dc8c11543a12029af29aad6c4579f7ad14960f5df9f21ffcdc34b6a8c90c4447"
 }
