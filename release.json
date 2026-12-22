@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 179,
-  "versionName": "1.0.178",
-  "notes": "New tablet channel hub, genre posters, decade cards and three-column portrait artist directory with consistent covers and headers.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.178.apk",
-  "size": 23954648,
-  "sha256": "108436dc5e01e6a391c3d035e75a0a97bfaaa327925af8f6d7530f902ac273ef"
+  "versionCode": 180,
+  "versionName": "1.0.179",
+  "notes": "Faster tablet Artist A\u2013Z, All Videos and channel menus. Smaller initial lists, faster artwork loading and reusable channel queues.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.179.apk",
+  "size": 23955327,
+  "sha256": "1041d2ac69f1e26324aa4952f5b188d958f8183df3003dce10b38fc661f357f7"
 }
