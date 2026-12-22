@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 181,
-  "versionName": "1.0.180",
-  "notes": "Christmas Rewind now has one Play Channel button on every screen. Updated TV remote navigation.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.180.apk",
-  "size": 23955376,
-  "sha256": "4906e59d0451643e1d37b393e674222244eb53048d945a41ad005ee46a9d9f04"
+  "versionCode": 182,
+  "versionName": "1.0.181",
+  "notes": "Christmas Rewind now has a silver Play ornament beside Search on phone, tablet and TV.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.181.apk",
+  "size": 23955672,
+  "sha256": "9227be088d0cf940e04bc8a4d25502bdac598fd1c28403be702a6e2a8aae0efa"
 }
