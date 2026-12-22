@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 180,
-  "versionName": "1.0.179",
-  "notes": "Faster tablet Artist A\u2013Z, All Videos and channel menus. Smaller initial lists, faster artwork loading and reusable channel queues.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.179.apk",
-  "size": 23955327,
-  "sha256": "1041d2ac69f1e26324aa4952f5b188d958f8183df3003dce10b38fc661f357f7"
+  "versionCode": 181,
+  "versionName": "1.0.180",
+  "notes": "Christmas Rewind now has one Play Channel button on every screen. Updated TV remote navigation.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.180.apk",
+  "size": 23955376,
+  "sha256": "4906e59d0451643e1d37b393e674222244eb53048d945a41ad005ee46a9d9f04"
 }
