@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 178,
-  "versionName": "1.0.177",
-  "notes": "New edge-to-edge artwork for all eleven genres and five decades on phones.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.177.apk",
-  "size": 23753463,
-  "sha256": "cbc99216ccc8d12752bf92d9e7c4e3df5e58bd31acbc7872cf7386889d05e082"
+  "versionCode": 179,
+  "versionName": "1.0.178",
+  "notes": "New tablet channel hub, genre posters, decade cards and three-column portrait artist directory with consistent covers and headers.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.178.apk",
+  "size": 23954648,
+  "sha256": "108436dc5e01e6a391c3d035e75a0a97bfaaa327925af8f6d7530f902ac273ef"
 }
