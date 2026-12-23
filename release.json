@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 185,
-  "versionName": "1.0.184",
-  "notes": "Added 320 videos for 221 artists. The catalog now loads separately from the Android startup page to support larger libraries.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.184.apk",
-  "size": 24070401,
-  "sha256": "dc8c11543a12029af29aad6c4579f7ad14960f5df9f21ffcdc34b6a8c90c4447"
+  "versionCode": 186,
+  "versionName": "1.0.185",
+  "notes": "Christmas Rewind remembers shuffled videos across channel changes and restarts, with a cooldown between rounds.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.185.apk",
+  "size": 24070791,
+  "sha256": "3acb024a2ab31938c21591303f19e3f21374d420dbbd21f75d93833a1c0a8d37"
 }
