@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 188,
-  "versionName": "1.0.187",
-  "notes": "Added 52 artists and 604 videos, upgraded 28 links with backups, and made room for five full rows on the TV holiday channel.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.187.apk",
-  "size": 24203549,
-  "sha256": "79ac0dedd77ab4b107b1706b62e7e8ccbb785c0e68ce316e37957d7998e28a9b"
+  "versionCode": 189,
+  "versionName": "1.0.188",
+  "notes": "Refined video links for 52 new artists. Includes 606 new videos, 28 quality upgrades with backups and a smaller TV holiday header.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.188.apk",
+  "size": 24203591,
+  "sha256": "98a74986bc8bc1475666b125e4df7dad15ea409a6bd7e568868cfc285327aae6"
 }
