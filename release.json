@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 187,
-  "versionName": "1.0.186",
-  "notes": "New TV guide with horizontal navigation, larger channel and genre artwork, and clear remote focus.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.186.apk",
-  "size": 24184880,
-  "sha256": "1c0115c190ec1154bc7faea5fa1501caec663cba076755b8712fdeefef95894e"
+  "versionCode": 188,
+  "versionName": "1.0.187",
+  "notes": "Added 52 artists and 604 videos, upgraded 28 links with backups, and made room for five full rows on the TV holiday channel.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.187.apk",
+  "size": 24203549,
+  "sha256": "79ac0dedd77ab4b107b1706b62e7e8ccbb785c0e68ce316e37957d7998e28a9b"
 }
