@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 186,
-  "versionName": "1.0.185",
-  "notes": "Christmas Rewind remembers shuffled videos across channel changes and restarts, with a cooldown between rounds.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.185.apk",
-  "size": 24070791,
-  "sha256": "3acb024a2ab31938c21591303f19e3f21374d420dbbd21f75d93833a1c0a8d37"
+  "versionCode": 187,
+  "versionName": "1.0.186",
+  "notes": "New TV guide with horizontal navigation, larger channel and genre artwork, and clear remote focus.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.186.apk",
+  "size": 24184880,
+  "sha256": "1c0115c190ec1154bc7faea5fa1501caec663cba076755b8712fdeefef95894e"
 }
