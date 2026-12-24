@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 190,
-  "versionName": "1.0.189",
-  "notes": "Added photo covers for 52 new artists in Artist A\u2013Z. Existing artwork is unchanged.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.189.apk",
-  "size": 24495775,
-  "sha256": "03d691bed5b33a8abfd34e01558ccab8b239ce8c63e63e68157ca47f801ed528"
+  "versionCode": 191,
+  "versionName": "1.0.190",
+  "notes": "The TV Christmas channel now fits exactly five full rows below a taller header and scrolls one row at a time.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.190.apk",
+  "size": 24495863,
+  "sha256": "172752766f5c05abca9a47dad5934b1d9c06d6aaf2aa796347b18205324b27a1"
 }
