@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 191,
-  "versionName": "1.0.190",
-  "notes": "The TV Christmas channel now fits exactly five full rows below a taller header and scrolls one row at a time.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.190.apk",
-  "size": 24495863,
-  "sha256": "172752766f5c05abca9a47dad5934b1d9c06d6aaf2aa796347b18205324b27a1"
+  "versionCode": 192,
+  "versionName": "1.0.191",
+  "notes": "Removed one holiday selection, reduced animated frame overhead, and improved playback behavior during buffering.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.191.apk",
+  "size": 24496001,
+  "sha256": "9fb4e6d89844b41daf6edccaca1e6edc75dc83cd302fb8cf7242c16197bf27ee"
 }
