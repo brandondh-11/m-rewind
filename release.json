@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 192,
-  "versionName": "1.0.191",
-  "notes": "Removed one holiday selection, reduced animated frame overhead, and improved playback behavior during buffering.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.191.apk",
-  "size": 24496001,
-  "sha256": "9fb4e6d89844b41daf6edccaca1e6edc75dc83cd302fb8cf7242c16197bf27ee"
+  "versionCode": 193,
+  "versionName": "1.0.192",
+  "notes": "Added 9,264 videos to the artist directory and search. Expanded alphabetical browsing and improved sorting for larger libraries.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/m-rewind/main/M-Rewind-1.0.192.apk",
+  "size": 24705744,
+  "sha256": "23ecb2da23ce2946bbd749de4f1079a1cbc1d852c7641e92764c9dc48771899f"
 }
